@@ -13,7 +13,7 @@ There are no hooks, scripts or background agents.
 ## Install
 
 ```sh
-claude plugin marketplace add naffis/waveform-plugins
+claude plugin marketplace add AdwaveInc/waveform-plugins
 claude plugin install waveform@waveform
 ```
 
