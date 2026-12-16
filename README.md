@@ -1,5 +1,7 @@
 # Waveform plugins
 
+This repository has moved to [AdwaveInc/waveform-plugins](https://github.com/AdwaveInc/waveform-plugins).
+
 Plugins that connect AI coding tools to [Waveform](https://getwaveform.com), which designs,
 builds and hosts landing pages and sites.
 
